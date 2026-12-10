@@ -1,0 +1,37 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Logs and runtime audit files
+logs/
+*.log
+*.jsonl
+
+# Testing and caches
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment and secrets
+.env
+*.env
+
+# Backups and temporary files
+*.bak*
+*.tmp
+*.temp
+*.swp
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# OS artifacts
+Thumbs.db
+.DS_Store

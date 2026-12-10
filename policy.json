@@ -1,0 +1,238 @@
+{
+  "version": "1.0.0",
+  "approval": {
+    "consent_timeout_seconds": 30,
+    "fail_closed": true,
+    "auto_approve_tier1_session": true,
+    "enable_status_bar": true,
+    "enable_corner_failsafe": true,
+    "kill_hotkey": "ctrl+alt+backspace"
+  },
+  "filesystem": {
+    "allowed_directories": [
+      "%USERPROFILE%\\Documents",
+      "%USERPROFILE%\\Desktop",
+      "%USERPROFILE%\\Downloads"
+    ],
+    "blocked_path_segments": [
+      "windows",
+      "program files",
+      "program files (x86)",
+      "programdata",
+      "appdata",
+      ".ssh",
+      ".gnupg",
+      ".aws",
+      ".azure",
+      ".kube",
+      ".gemini",
+      "user data",
+      "login data",
+      "web data",
+      "cookies",
+      "network",
+      "local state"
+    ],
+    "blocked_extensions": [
+      ".env",
+      ".pem",
+      ".key",
+      ".pfx",
+      ".p12",
+      ".kdbx",
+      ".jks",
+      ".ppk",
+      ".ovpn",
+      ".rdp"
+    ],
+    "blocked_filenames": [
+      ".env",
+      ".env.local",
+      ".env.production",
+      ".env.development",
+      "id_rsa",
+      "id_ed25519",
+      "id_ecdsa",
+      "credentials",
+      "credentials.json",
+      "token.json",
+      "login data",
+      "cookies",
+      "local state",
+      "ntuser.dat"
+    ],
+    "max_read_bytes": 524288,
+    "max_list_items": 300
+  },
+  "privacy": {
+    "redact_sensitive_windows": true,
+    "sensitive_window_titles": [
+      "serasa",
+      "itaú",
+      "itau",
+      "bradesco",
+      "santander",
+      "nubank",
+      "banco do brasil",
+      "bb.com.br",
+      "caixa econômica",
+      "caixa.gov.br",
+      "banco inter",
+      "btg pactual",
+      "c6 bank",
+      "mercado pago",
+      "sicredi",
+      "sicoob",
+      "xp investimentos",
+      "binance",
+      "bitwarden",
+      "keepass",
+      "1password",
+      "lastpass",
+      "dashlane",
+      "proton pass",
+      "segurança do windows",
+      "windows security",
+      "controle de conta de usuário",
+      "user account control"
+    ],
+    "sensitive_processes": [
+      "bitwarden.exe",
+      "keepass.exe",
+      "keepassxc.exe",
+      "1password.exe",
+      "credentialuibroker.exe",
+      "consent.exe",
+      "secui.exe",
+      "mstsc.exe"
+    ],
+    "human_auth_window_titles": [
+      "segurança do windows",
+      "windows security",
+      "windows hello",
+      "controle de conta de usuário",
+      "user account control",
+      "verificação em duas etapas",
+      "two-factor",
+      "2fa",
+      "authenticator",
+      "código de verificação",
+      "verification code",
+      "passkey",
+      "chave de acesso",
+      "captcha",
+      "confirme sua identidade",
+      "verify your identity"
+    ],
+    "human_auth_processes": [
+      "credentialuibroker.exe",
+      "consent.exe",
+      "pickerhost.exe",
+      "lockapp.exe"
+    ],
+    "authorized_autofill_titles": []
+  },
+  "chrome_protection": {
+    "block_personal_chrome_gui": true,
+    "chrome_processes": [
+      "chrome.exe"
+    ],
+    "allowed_window_title_markers": [
+      "agentchrome",
+      "agent workspace"
+    ]
+  },
+  "processes": {
+    "protected_processes": [
+      "system",
+      "registry",
+      "smss.exe",
+      "csrss.exe",
+      "wininit.exe",
+      "services.exe",
+      "lsass.exe",
+      "winlogon.exe",
+      "dwm.exe",
+      "svchost.exe",
+      "explorer.exe",
+      "code.exe",
+      "msmpeng.exe",
+      "nissrv.exe",
+      "securityhealthservice.exe",
+      "securityhealthsystray.exe",
+      "audiodg.exe",
+      "fontdrvhost.exe",
+      "sihost.exe",
+      "taskhostw.exe",
+      "ctfmon.exe",
+      "lockapp.exe",
+      "memcompression",
+      "vmmem"
+    ],
+    "allowed_apps": {
+      "notepad": "C:\\Windows\\System32\\notepad.exe",
+      "bloco de notas": "C:\\Windows\\System32\\notepad.exe",
+      "calc": "C:\\Windows\\System32\\calc.exe",
+      "calculadora": "C:\\Windows\\System32\\calc.exe",
+      "explorer": "C:\\Windows\\explorer.exe",
+      "explorador": "C:\\Windows\\explorer.exe",
+      "mspaint": "C:\\Windows\\System32\\mspaint.exe",
+      "paint": "C:\\Windows\\System32\\mspaint.exe"
+    }
+  },
+  "input": {
+    "blocked_shortcuts": [
+      "win+r",
+      "ctrl+alt+del",
+      "ctrl+alt+delete",
+      "win+l",
+      "win+x",
+      "ctrl+shift+esc"
+    ],
+    "max_wait_seconds": 30,
+    "max_type_length": 4000,
+    "type_char_delay_seconds": 0.012
+  },
+  "registry": {
+    "read_only": true,
+    "allowed_hives": [
+      "HKCU",
+      "HKEY_CURRENT_USER",
+      "HKLM",
+      "HKEY_LOCAL_MACHINE",
+      "HKCR",
+      "HKEY_CLASSES_ROOT",
+      "HKCC",
+      "HKEY_CURRENT_CONFIG"
+    ],
+    "blocked_subkey_prefixes": [
+      "sam",
+      "security",
+      "system\\currentcontrolset\\control\\lsa",
+      "software\\microsoft\\protect",
+      "software\\microsoft\\windows\\currentversion\\credentials"
+    ]
+  },
+  "powershell": {
+    "max_timeout_seconds": 60,
+    "max_output_chars": 16000,
+    "blocked_patterns": [
+      "(?i)-enc(odedcommand)?\\b",
+      "(?i)\\b(invoke-webrequest|invoke-restmethod|iwr|irm|curl|wget|start-bitstransfer)\\b",
+      "(?i)\\b(downloadstring|downloadfile|webclient|httpclient|net\\.sockets|tcpclient)\\b",
+      "(?i)\\b(invoke-expression|iex)\\b",
+      "(?i)\\bremove-item\\b.*(-recurse|-force)",
+      "(?i)\\b(rm|del|erase|rd|rmdir)\\b.*(/s|/q|-r|-rf|-force|-recurse)",
+      "(?i)\\b(format-volume|clear-disk|initialize-disk|diskpart|bcdedit|vssadmin|wbadmin|cipher\\s+/w)\\b",
+      "(?i)\\b(set-mppreference|add-mppreference|disable-windowsoptionalfeature|netsh\\s+advfirewall)\\b",
+      "(?i)\\b(reg\\s+(add|delete|import)|set-itemproperty|new-itemproperty|remove-itemproperty)\\b.*(hkcu|hklm|registry::)",
+      "(?i)\\b(schtasks|register-scheduledtask|new-service|sc\\.exe\\s+(create|config|delete))\\b",
+      "(?i)\\b(net\\s+user|net\\s+localgroup|add-localuser|add-localgroupmember)\\b",
+      "(?i)\\b(stop-computer|restart-computer|shutdown\\.exe|shutdown\\s+/)\\b",
+      "(?i)\\b(frombase64string|reflection\\.assembly|add-type)\\b"
+    ]
+  },
+  "screenshot": {
+    "max_dimension": 1440
+  }
+}
